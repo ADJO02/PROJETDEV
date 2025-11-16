@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ======== HEADER / NAVIGATION ======== -->
+    <header>
+        <nav>
+            <h1>Mon Portfolio</h1>
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#hobbies">Hobbies</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ======== ACCUEIL ======== -->
+    <section id="accueil" class="section">
+        <h2>Bienvenue sur mon Portfolio</h2>
+        <p>
+            Je suis un apprenant en développement web passionné par la création de sites modernes,
+            interactifs et bien structurés. Ce portfolio présente mon parcours, mes compétences et
+            mes réalisations.
+        </p>
+        <img src="img/photo.jpg" alt="Ma photo" class="photo-profil">
+    </section>
+
+    <!-- ======== À PROPOS ======== -->
+    <section id="apropos" class="section">
+        <h2>À propos</h2>
+        <p>
+            Je m'appelle <strong>NIANKOUN ADJO ANNE</strong>, actuellement en formation en développement web.
+            Curieux et motivé, j'aime apprendre de nouvelles technologies et les appliquer dans des
+            projets concrets.
+        </p>
+
+        <h3>Mon parcours</h3>
+        <p>
+            Après avoir découvert ma passion pour le numérique, j'ai choisi de suivre une formation
+            en développement web. J’y apprends les bases essentielles : HTML, CSS, JavaScript,
+            ainsi que la logique de programmation.
+        </p>
+
+        <h3>Mes valeurs</h3>
+        <ul>
+            <li>Apprentissage continu</li>
+            <li>Travail bien fait</li>
+            <li>Créativité</li>
+            <li>Esprit d’équipe</li>
+            <li>Autonomie</li>
+        </ul>
+    </section>
+
+    <!-- ======== COMPÉTENCES ======== -->
+    <section id="competences" class="section">
+        <h2>Compétences</h2>
+
+        <h3>Compétences techniques</h3>
+        <ul>
+            <li>Création de sites web avec HTML / CSS</li>
+            <li>JavaScript (fonctions, événements, objets)</li>
+            <li>Responsive design (Flexbox, Grid)</li>
+            <li>Manipulation du DOM</li>
+            <li>Validation et dynamisation de formulaires</li>
+            <li>Notions de Git / GitHub</li>
+        </ul>
+
+        <h3>Compétences personnelles</h3>
+        <ul>
+            <li>Organisation et gestion du temps</li>
+            <li>Bonne communication</li>
+            <li>Créativité et sens du détail</li>
+            <li>Esprit d’équipe</li>
+            <li>Adaptabilité</li>
+        </ul>
+    </section>
+
+    <!-- ======== PROJETS ======== -->
+    <section id="projets" class="section">
+        <h2>Mes Projets</h2>
+
+        <div class="projet">
+            <h3>🧮 Mini-calculateur JavaScript</h3>
+            <p>
+                Un calculateur simple permettant d'effectuer des opérations basiques.
+                Projet pratique pour manipuler les fonctions JavaScript et le DOM.
+            </p>
+        </div>
+
+        <div class="projet">
+            <h3>⏰ Horloge en temps réel</h3>
+            <p>
+                Horloge dynamique mise à jour automatiquement grâce à JavaScript
+                et la fonction <code>setInterval()</code>.
+            </p>
+        </div>
+
+        <div class="projet">
+            <h3>📄 Formulaire dynamique</h3>
+            <p>
+                Formulaire avec validation, messages d’erreur et interactions
+                dynamiques en JavaScript.
+            </p>
+        </div>
+
+        <div class="projet">
+            <h3>👤 Page "À propos" stylée</h3>
+            <p>
+                Une page moderne et élégante réalisée avec un design soigné
+                en HTML et CSS.
+            </p>
+        </div>
+
+        <div class="projet">
+            <h3>💼 Portfolio complet</h3>
+            <p>
+                Le site que vous consultez actuellement : combinaison de HTML, CSS et JavaScript.
+            </p>
+        </div>
+    </section>
+
+    <!-- ======== HOBBIES ======== -->
+    <section id="hobbies" class="section">
+        <h2>Hobbies et activités sportives</h2>
+        <p>Voici quelques activités qui me passionnent :</p>
+
+        <ul>
+            <li>🎧 Musique : écoute et création</li>
+            <li>📚 Lecture : romans et développement personnel</li>
+            <li>⚽ Football : pratique en club / loisir</li>
+            <li>🏋️ Fitness : entraînement régulier</li>
+            <li>✈️ Voyages : découvrir de nouvelles cultures</li>
+        </ul>
+    </section>
+
+    <!-- ======== CONTACT ======== -->
+    <section id="contact" class="section">
+        <h2>Formulaire de contact</h2>
+        <p>
+            Vous souhaitez me poser une question ou obtenir plus d'informations ?
+            Remplissez ce formulaire :
+        </p>
+
+        <form>
+            <label for="nom">Nom :</label>
+            <input type="text" id="nom" required>
+
+            <label for="email">Email :</label>
+            <input type="email" id="email" required>
+
+            <label for="message">Message :</label>
+            <textarea id="message" required></textarea>
+
+            <button type="submit">Envoyer</button>
+        </form>
+    </section>
+
+    <!-- ======== FOOTER ======== -->
+    <footer>
+        <p>© 2025 Mon Portfolio — Tous droits réservés.</p>
+        <div class="reseaux">
+            <a href="#">LinkedIn</a>
+            <a href="#">GitHub</a>
+            <a href="#">Instagram</a>
+        </div>
+    </footer>
+
+    <!-- ======== SCRIPT JAVASCRIPT (ÉTAPE 5) ======== -->
+    <script>
+        // Validation du formulaire
+        document.addEventListener("DOMContentLoaded", function() {
+
+            const form = document.querySelector("form");
+
+            form.addEventListener("submit", function(event) {
+                event.preventDefault(); // Empêche l'envoi automatique
+
+                let nom = document.getElementById("nom");
+                let email = document.getElementById("email");
+                let message = document.getElementById("message");
+
+                if (nom.value.trim() === "") {
+                    alert("Veuillez entrer votre nom.");
+                    nom.focus();
+                    return;
+                }
+
+                // Vérification simple du format email
+                let emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+
+                if (!email.value.match(emailPattern)) {
+                    alert("Veuillez entrer un email valide.");
+                    email.focus();
+                    return;
+                }
+
+                if (message.value.trim() === "") {
+                    alert("Veuillez entrer un message.");
+                    message.focus();
+                    return;
+                }
+
+                alert("Message envoyé avec succès !");
+                form.reset(); // Réinitialise le formulaire
+            });
+
+        });
+
+        // Effet de survol sur les projets
+        document.querySelectorAll(".projet").forEach((projet) => {
+            projet.addEventListener("mouseover", () => {
+                projet.style.backgroundColor = "#e6ecff";
+                projet.style.transform = "scale(1.02)";
+                projet.style.transition = "0.3s";
+            });
+
+            projet.addEventListener("mouseout", () => {
+                projet.style.backgroundColor = "white";
+                projet.style.transform = "scale(1)";
+            });
+        });
+    </script>
+
+</body>
+
+</html>
